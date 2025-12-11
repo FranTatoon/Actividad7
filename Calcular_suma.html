@@ -91,6 +91,7 @@ cat > index.html << 'EOF' <!DOCTYPE html>
                 }
             }
 
+
             function calcularMultiplicacion() {
                 var num1 = parseFloat(document.getElementById("num1").value);
                 var num2 = parseFloat(document.getElementById("num2").value);
@@ -102,6 +103,26 @@ cat > index.html << 'EOF' <!DOCTYPE html>
                     document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
                 }
             }
+
+
+            function calcularDivision() {
+                var num1 = parseFloat(document.getElementById("num1").value);
+                var num2 = parseFloat(document.getElementById("num2").value);
+                if (num2 === 0) {
+                    document.getElementById("resultado").innerHTML = "Error: No se puede dividir por cero";
+                } else {
+                    var resultado = num1 / num2;
+                    document.getElementById("resultado").innerHTML = "Resultado: " + resultado;
+                }
+            }
+        </script>
+
+        <input type="button" value="Calcular suma" onclick="calcularSuma()">
+        <input type="button" value="Calcular suma" style="background-color: green;" onclick="calcularSuma()">
+        <input type="button" value="Calcular resta" style="background-color: red;" onclick="calcularResta()">
+
+
+
         </script>
 
         <input type="button" value="Calcular suma" onclick="calcularSuma()">
