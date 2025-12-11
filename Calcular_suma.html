@@ -94,13 +94,8 @@ cat > index.html << 'EOF' <!DOCTYPE html>
             function calcularMultiplicacion() {
                 var num1 = parseFloat(document.getElementById("num1").value);
                 var num2 = parseFloat(document.getElementById("num2").value);
-
-                if (!isNaN(num1) && !isNaN(num2)) {
-                    var multiplicacion = num1 * num2;
-                    document.getElementById("resultado").innerHTML = "El resultado de la multiplicación es: " + multiplicacion;
-                } else {
-                    document.getElementById("resultado").innerHTML = "Por favor, ingrese dos números válidos.";
-                }
+                var resultado = num1 * num2;
+                document.getElementById("resultado").innerHTML = "Resultado: " + resultado;
             }
         </script>
 
@@ -108,6 +103,7 @@ cat > index.html << 'EOF' <!DOCTYPE html>
         <input type="button" value="Calcular suma" style="background-color: green;" onclick="calcularSuma()">
         <input type="button" value="Calcular resta" style="background-color: red;" onclick="calcularResta()">
 
+        <input type="button" value="Calcular multiplicación" onclick="calcularMultiplicacion()">
     </body>
 
     </html>
